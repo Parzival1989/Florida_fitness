@@ -1,0 +1,7 @@
+# Website engineering standard
+
+Landry V1 (release d574160, separate private repository) establishes the minimum quality benchmark for every new website: cinematic design, coherent typography, mobile responsiveness, accessible interactions, bilingual parity where relevant, performance-conscious assets and a clear conversion path. Treat it as a floor, not a design to copy blindly.
+
+Florida Fitness must improve on that baseline with a distinct identity, useful interactive experiences, grounded local information and polished visual hierarchy. Never reuse another client's branding, content, photographs, private files or unlicensed assets. Preserve the independent repository.
+
+Use semantic HTML, progressive enhancement, shared CSS/JS, reduced-motion support, keyboard navigation, visible focus, and relative paths. Keep French and English content in parity. No fabricated claims, testimonials, prices, credentials or fake facility images. Label concept visuals and verify owner authorization before publication. No credentials or personal data in source. Preview stays noindex until approval. Test links, both languages, mobile/desktop layouts, interactions and accessibility before release. Document decisions and use reviewable commits.

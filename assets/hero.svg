@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 680" role="img" aria-label="Stylized strength training equipment">
+<defs><linearGradient id="steel" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#a0ad9d"/><stop offset=".2" stop-color="#39483d"/><stop offset=".43" stop-color="#d0d9c9"/><stop offset=".58" stop-color="#556357"/><stop offset="1" stop-color="#161e19"/></linearGradient><linearGradient id="plate" x1=".1" y1="0" x2=".95" y2="1"><stop stop-color="#4e6051"/><stop offset=".35" stop-color="#1f2d23"/><stop offset=".8" stop-color="#0d130f"/><stop offset="1" stop-color="#475348"/></linearGradient><linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#edf99f"/><stop offset=".35" stop-color="#bce743"/><stop offset="1" stop-color="#526d26"/></linearGradient><radialGradient id="glow"><stop stop-color="#ccff59" stop-opacity=".3"/><stop offset="1" stop-color="#ccff59" stop-opacity="0"/></radialGradient><pattern id="knurl" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M0 0 9 9M0 9 9 0" stroke="#d8dfcf" stroke-width=".8" opacity=".4"/></pattern></defs>
+<ellipse cx="391" cy="336" rx="345" ry="310" fill="url(#glow)"/><g opacity=".25" fill="none" stroke="#cce98c"><circle cx="380" cy="330" r="280" stroke-dasharray="3 13"/><circle cx="380" cy="330" r="231"/><path d="M55 330H705M380 35V625M110 95 650 575M110 575 650 95" stroke-dasharray="5 12"/></g>
+<path d="M105 580 660 580 710 625 50 625Z" fill="#0a0f0b" opacity=".6"/><ellipse cx="385" cy="572" rx="290" ry="38" fill="#070b08" opacity=".65"/>
+<g transform="translate(380 327) rotate(-26)">
+<rect x="-328" y="-20" width="656" height="40" rx="18" fill="url(#steel)" stroke="#859283" stroke-width="2"/><rect x="-130" y="-18" width="260" height="36" rx="15" fill="url(#knurl)"/><rect x="-154" y="-24" width="16" height="48" rx="4" fill="#c4d0bd"/><rect x="138" y="-24" width="16" height="48" rx="4" fill="#c4d0bd"/>
+<g transform="translate(-208 0)">
+<ellipse cx="-61" rx="43" ry="139" fill="#0c120e" stroke="#5b7058" stroke-width="3"/>
+<path d="M-61-139H-25C-4-139 16-78 16 0S-4 139-25 139H-61C-38 139-18 78-18 0S-38-139-61-139Z" fill="url(#plate)" stroke="#61755c" stroke-width="2"/>
+<ellipse cx="-25" rx="41" ry="139" fill="url(#plate)" stroke="#a3ba80" stroke-width="4"/><ellipse cx="-25" rx="31" ry="112" fill="none" stroke="#7e935d" stroke-width="2"/>
+<path d="M-8-133H21C45-133 65-73 65 0S45 133 21 133H-8C14 133 34 73 34 0S14-133-8-133Z" fill="url(#plate)" stroke="#566b51" stroke-width="2"/>
+<ellipse cx="21" rx="45" ry="133" fill="url(#plate)" stroke="url(#rim)" stroke-width="5"/><ellipse cx="21" rx="35" ry="112" fill="none" stroke="#657e50" stroke-width="2"/><ellipse cx="21" rx="19" ry="50" fill="#0d170f" stroke="#a2b990" stroke-width="3"/><ellipse cx="21" rx="12" ry="30" fill="url(#steel)"/>
+</g>
+<g transform="translate(225 0)">
+<ellipse cx="-26" rx="46" ry="140" fill="url(#plate)" stroke="#7b9263" stroke-width="3"/><path d="M-26-140H14C41-140 60-79 60 0S41 140 14 140H-26C0 140 20 79 20 0S0-140-26-140Z" fill="url(#plate)" stroke="#576d50" stroke-width="2"/><ellipse cx="14" rx="46" ry="140" fill="url(#plate)" stroke="url(#rim)" stroke-width="5"/>
+<ellipse cx="14" rx="35" ry="119" fill="none" stroke="#798d5a" stroke-width="2"/><path d="M20-107q30 22 30 70M20 107q30-22 30-70" fill="none" stroke="#b6d86a" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="14" rx="17" ry="48" fill="#09130c" stroke="#a5b590" stroke-width="3"/><ellipse cx="14" rx="11" ry="29" fill="url(#steel)"/>
+<path d="M18-70 25-70 25-51 18-51Z M18 51 25 51 25 70 18 70Z" fill="#c7ec5b"/>
+</g></g>
+<g font-family="Arial,sans-serif" font-size="12" letter-spacing="3" fill="#a9c28f"><path d="M78 155H185L222 194M537 517L583 548H693" fill="none" stroke="#a9c28f" stroke-width="1.4"/><circle cx="222" cy="194" r="4" fill="#d5fa50"/><circle cx="537" cy="517" r="4" fill="#d5fa50"/><text x="78" y="145">01 / LOAD</text><text x="583" y="570">02 / CONTROL</text></g></svg>
